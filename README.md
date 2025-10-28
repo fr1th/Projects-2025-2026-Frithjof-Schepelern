@@ -15,5 +15,7 @@ Throughout the project following API's are used in the following order:
 8. DST MPK3 (source: https://www.statistikbanken.dk/statbank5a/SelectVarVal/Define.asp?MainTable=MPK3&PLanguage=0&PXSId=0&wsid=cftree)
 
 Dependencies: Apart from standard packages for python the project relies on the reader having following installations:
+
 #%pip install git+https://github.com/alemartinello/dstapi
+
 #%pip install fredapi
