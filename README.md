@@ -1,4 +1,4 @@
-# Projects-2025-2026-Frithjof-Schepelern
+# Projects-2025-Frithjof-Schepelern
 
 The project, named "Post-pandemic inflation in Denmark: An analysis", seeks to explore the dynamics of post-pandemic inflation in Denmark. 
 
